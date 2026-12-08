@@ -20,3 +20,6 @@ The website attempts to autoplay music on page load. Mobile browsers often block
 In repository Settings → Pages, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
 
 Expected URL: https://shahbaz95ansari.github.io/shahbaz-shabana-engagement/
+
+
+Latest design update: the date is hidden until the scratch reveal, which now appears immediately after the opening hero. The flower shower is lighter, sections animate into view while scrolling, and the original invitation wording appears as a simple closing message.
