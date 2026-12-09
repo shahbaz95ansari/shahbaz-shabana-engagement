@@ -21,6 +21,17 @@
 body{background:linear-gradient(180deg,#f5efe3 0%,#fffaf1 45%,#eee4d7 100%);color:var(--ink)}
 .hero{background:radial-gradient(ellipse at 50% 34%,rgba(255,253,247,.98),rgba(245,239,227,.9) 54%,rgba(226,211,190,.82) 100%)}
 .hero-card{background:linear-gradient(140deg,rgba(255,253,247,.96),rgba(238,228,215,.92));box-shadow:0 25px 90px rgba(77,53,43,.13),inset 0 0 0 4px rgba(173,135,72,.13)}
+.hero-names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.15;
+}
+
+.hero-names .ampersand {
+  font-size: 0.65em;
+  margin: 5px 0;
+}
 .card-inner{background:linear-gradient(180deg,rgba(255,253,247,.92),rgba(250,244,233,.96))}
 .ornament-rule span{background:#fffaf1}
 .eyebrow{font-size:11px;letter-spacing:.19em;color:var(--rose-dark)}
