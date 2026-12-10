@@ -28,7 +28,7 @@ body{background:linear-gradient(180deg,#f5efe3 0%,#fffaf1 45%,#eee4d7 100%);colo
 .invited-line{font-size:10px;color:#756760;letter-spacing:.17em}
 .hero-title{color:#382e2b}
 .hero-title em,.section-title em{color:#8b5360}
-.hero-names,.couple-names,.closing-names{color:#642f42}
+.hero-names,.couple-names,.closing-names{color: #641E32}
 .hero-footnote{font-size:10px;letter-spacing:.18em;color:#756760}
 .floral-corner{color:rgba(139,83,96,.28)}
 .scroll-cue{font-size:10px;color:var(--rose-dark)}
@@ -70,6 +70,17 @@ body{background:linear-gradient(180deg,#f5efe3 0%,#fffaf1 45%,#eee4d7 100%);colo
 .petal.deep{background:linear-gradient(135deg,#c7a0a2,#946575)}
 .sparkle{color:#c3a36b;text-shadow:0 0 7px rgba(195,163,107,.45)}
 .closing-ornament,.event-icon,.top-ornament,.bottom-ornament{color:#ad8748}
+.closing-names {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #641E32;
+  line-height: 1.2;
+}
+
+.closing-names .ampersand {
+  margin: 5px 0;
+}
 @media(max-width:650px){
   .section-pad{padding:78px 19px}
   .eyebrow{font-size:10px;letter-spacing:.16em}
