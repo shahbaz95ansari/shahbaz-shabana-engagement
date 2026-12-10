@@ -12,6 +12,24 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <section class="envelope-screen" id="envelopeScreen" aria-label="Open your invitation">
+    <div class="envelope-backdrop" aria-hidden="true"></div>
+    <div class="envelope-stage">
+      <p class="envelope-kicker">A SPECIAL INVITATION</p>
+      <button class="envelope" id="openEnvelope" type="button" aria-label="Open the engagement invitation">
+        <span class="envelope-shadow" aria-hidden="true"></span>
+        <span class="envelope-letter" aria-hidden="true"><span class="letter-monogram">S <i>&amp;</i> S</span><span class="letter-rule"></span><span class="letter-caption">AN INVITATION TO CELEBRATE</span></span>
+        <span class="envelope-body" aria-hidden="true"></span>
+        <span class="envelope-flap" aria-hidden="true"></span>
+        <span class="envelope-name" aria-hidden="true">SHAHBAZ <i>&amp;</i> SHABANA</span>
+        <span class="wax-seal" aria-hidden="true"><span>S <i>&amp;</i> S</span></span>
+        <span class="envelope-edge" aria-hidden="true"></span>
+      </button>
+      <p class="envelope-instruction">TAP THE SEAL TO OPEN</p>
+      <span class="envelope-hint" aria-hidden="true">A moment made special</span>
+    </div>
+    <div class="envelope-particles" id="envelopeParticles" aria-hidden="true"></div>
+  </section>
   <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
   <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
   <div class="grain" aria-hidden="true"></div>
@@ -29,11 +47,7 @@
           <div class="ornament-rule"><span>✦</span></div>
           <p class="invited-line">WITH THE BLESSINGS OF ALMIGHTY ALLAH</p>
           <h1 class="hero-title">The Engagement<br><em>Ceremony of</em></h1>
-          <div class="hero-names">
-  <span class="name-line">Shahbaz</span>
-  <span class="ampersand">&amp;</span>
-  <span class="name-line">Shabana</span>
-          </div>
+          <div class="hero-names"><span class="name-line">Shahbaz</span><span class="name-amp">&amp;</span><span class="name-line">Shabana</span></div>
           <p class="hero-footnote">YOU ARE CORDIALLY INVITED</p>
           <div class="bottom-ornament" aria-hidden="true">❀　❧　❀</div>
         </div>
@@ -45,6 +59,7 @@
       <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
       <h2 class="section-title">A date to remember</h2>
       <p class="scratch-instruction">Scratch the golden surface to reveal our special day.</p>
+      <p class="scratch-gate-note" id="scratchGateNote" role="status">Reveal the date to continue through the invitation.</p>
       <div class="scratch-wrap">
         <div class="scratch-reveal" id="scratchReveal">
           <div class="reveal-ornament">✧　❧　✧</div>

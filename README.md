@@ -16,3 +16,13 @@ Upload the contents of this folder to the root of your existing repository. Keep
 
 Event: 28 December 2026, 12:00 PM onwards
 Venue: Golden Wedding Palace, Bhuli, Dhanbad, Jharkhand, India
+
+
+## V4 additions
+- Premium burgundy and champagne-gold envelope opening screen with S & S wax seal.
+- Tapping the seal opens the invitation and triggers the background-music playback attempt.
+- Hero names are stacked vertically.
+- Scrolling is held at the scratch-card reveal until the date is revealed.
+- Refined scroll reveal transitions and reduced-motion support.
+
+Music note: add your own piano MP3 at `assets/piano.mp3` if you want background music. The archive does not contain a music track.
